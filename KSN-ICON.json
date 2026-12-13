@@ -1,0 +1,26 @@
+{
+  "name": "KSN-ICON",
+  "description": "KSN 策略组圆形图标",
+  "icons": [
+    {
+      "name": "Disney+",
+      "url": "https://raw.githubusercontent.com/U41ovo/KSN-ICON/main/Icons/Disney+.png"
+    },
+    {
+      "name": "HBOMax",
+      "url": "https://raw.githubusercontent.com/U41ovo/KSN-ICON/main/Icons/HBOMax.png"
+    },
+    {
+      "name": "Netflix",
+      "url": "https://raw.githubusercontent.com/U41ovo/KSN-ICON/main/Icons/Netflix.png"
+    },
+    {
+      "name": "Paramount+",
+      "url": "https://raw.githubusercontent.com/U41ovo/KSN-ICON/main/Icons/Paramount+.png"
+    },
+    {
+      "name": "hulu",
+      "url": "https://raw.githubusercontent.com/U41ovo/KSN-ICON/main/Icons/hulu.png"
+    }
+  ]
+}
