@@ -1,10 +1,10 @@
 {
   "name": "KSN-ICON",
-  "description": "KSN 策略组圆形图标",
+  "description": "KSN ICON",
   "icons": [
     {
       "name": "Disney+",
-      "url": "https://raw.githubusercontent.com/U41ovo/KSN-ICON/main/Icons/Disney+.png"
+      "url": "https://raw.githubusercontent.com/U41ovo/KSN-ICON/main/Icons/DisneyPlus.png"
     },
     {
       "name": "HBOMax",
